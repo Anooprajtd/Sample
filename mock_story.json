@@ -1,0 +1,9 @@
+{
+  "jira_id": "TURBO-101",
+  "summary": "Add user login endpoint",
+  "status": "In Progress",
+  "reporter": "Anoop",
+  "description": "Users should be able to log in using their email and password.",
+  "comments": [],
+  "labels": []
+}

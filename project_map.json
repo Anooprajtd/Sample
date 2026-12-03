@@ -1,0 +1,39 @@
+{
+  "TURBO": {
+    "repo_path": "/home/anoop/repos/TURBO",
+    "jira_project_key": "TURBO",
+    "git_remote": "origin",
+    "default_branch": "main",
+    "branch_prefix": "ai/AutonomusAgent-",
+    "canonical_paths": [
+      "com/syniverse",
+      "src/test/resources/com/syniverse",
+      "src/test/java/steps",
+      "src/test/java/com/syniverse"
+    ],
+    "exclude_paths": [
+      "Draft.features",
+      "draft",
+      "archive",
+      "backup",
+      "old",
+      "allure-results",
+      "allure-report",
+      "test-code"
+    ],
+    "flavour_map": {
+      "SMPP": [
+        "src/test/resources/com/syniverse/features/SMPP_Messaging.feature"
+      ],
+      "SMPP_SMSC": [
+        "src/test/resources/com/syniverse/features/SMPP_PSAP_as_SMSC_configurations_types.feature"
+      ],
+      "API": [
+        "src/test/resources/com/syniverse/features/API_Messaging_MT_Tests.feature"
+      ],
+      "WEB": []
+    },
+    "dev_base_url": "https://dev.turbo.internal",
+    "api_spec_url": null
+  }
+}
